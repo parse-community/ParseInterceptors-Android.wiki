@@ -1,4 +1,4 @@
-`ParseInterceptor` is a powerful mechanism which allows you to monitor the REST http requests and responses between Parse SDK and Parse Server.
+ParseInterceptor is a powerful mechanism which allows you to monitor the REST http requests and responses between Parse SDK and Parse Server.
 
 The following diagram outlines how it works:
 
