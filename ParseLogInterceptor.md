@@ -13,7 +13,7 @@ In your app's `build.gradle`, add dependency from maven.
 dependencies {
     compile 'com.parse:parse-android:1.10.1'
     // Check when we publish to maven
-    debugCompile 'com.parse:parse-interceptors:0.0.1'
+    debugCompile 'com.parse:parseinterceptors:0.0.1'
 }
 ```
 #### Add ParseLogInterceptor to Parse
