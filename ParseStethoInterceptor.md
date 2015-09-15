@@ -10,7 +10,7 @@ In your app's `build.gradle`, add dependency from maven.
 
 ```groovy
 dependencies {
-    compile 'com.parse:parse-android:1.10.1'
+    compile 'com.parse:parse-android:1.10.2'
     debugCompile 'com.facebook.stetho:stetho:1.2.0'
     // Check when we publish to maven
     debugCompile 'com.parse:parseinterceptors:0.0.1'
