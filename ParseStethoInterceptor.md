@@ -14,6 +14,8 @@ dependencies {
     debugCompile 'com.facebook.stetho:stetho:1.2.0'
     // Check when we publish to maven
     debugCompile 'com.parse:parseinterceptors:0.0.1'
+    // If you are using okhttp in your app, make sure you use 2.5.0 or above
+    // compile com.squareup.okhttp:okhttp:2.5.0
 }
 ```
 
