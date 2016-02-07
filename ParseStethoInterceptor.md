@@ -4,7 +4,7 @@
 
 Check [the website][parse.com] and [getting started][guide] about how to setup Parse.
 
-#### Add ParseInterceotprs dependency to your app
+#### Add ParseInterceptors dependency to your app
 
 In your app's `build.gradle`, add dependency from maven.
 
