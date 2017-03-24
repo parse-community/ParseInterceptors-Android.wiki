@@ -11,8 +11,8 @@ In your app's `build.gradle`, add dependency from maven.
 
 ```groovy
 dependencies {
-    compile 'com.parse:parse-android:1.10.2'
-    debugCompile 'com.parse:parseinterceptors:0.0.1'
+    compile 'com.parse:parse-android:1.14.0'
+    debugCompile 'com.parse:parseinterceptors:0.0.2'
     // If you are using okhttp in your app, make sure you use 2.5.0 or above
     // compile com.squareup.okhttp:okhttp:2.5.0
 }
