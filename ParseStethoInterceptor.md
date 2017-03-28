@@ -10,9 +10,9 @@ In your app's `build.gradle`, add dependency from maven.
 
 ```groovy
 dependencies {
-    compile 'com.parse:parse-android:1.10.2'
-    debugCompile 'com.facebook.stetho:stetho:1.2.0'
-    debugCompile 'com.parse:parseinterceptors:0.0.1'
+    compile 'com.parse:parse-android:1.14.1'
+    debugCompile 'com.facebook.stetho:stetho:1.4.2'
+    debugCompile 'com.parse:parseinterceptors:0.0.2'
     // If you are using okhttp in your app, make sure you use 2.5.0 or above
     // compile com.squareup.okhttp:okhttp:2.5.0
 }
@@ -26,7 +26,7 @@ In you app's `Application#oncreate()`, first initialze Stetho, then initialize a
 // The stetho initialization may change if you use different Stetho version
 Stetho.initializeWithDefaults(this);
 
-Parse.addParseNetworkInterceptor(new ParseStethoInterceptor());
+Parse.addNetworkInterceptor(new ParseStethoInterceptor());
 // Interceptor should be added before your initialize Parse
 Parse.initialize(this);
 ```
